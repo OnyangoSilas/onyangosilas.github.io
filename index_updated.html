@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Portfolio of Onyango Silas (~S4R™), Actuarial Science with IT student, CIC Insurance Financial Advisor, and aspiring data and technology professional.">
+  <meta name="author" content="Onyango Silas">
+  <title>Onyango Silas (~S4R™) | Professional Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">~S4R<span>™</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false"
+        aria-controls="navLinks">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="theme-toggle" id="themeToggle"
+        aria-label="Switch color theme" title="Switch color theme">
+        <i class="fas fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+          <h1>Onyango Silas <span>(~S4R™)</span></h1>
+
+          <h2>Actuarial Science with IT <span>•</span> Financial Services
+            <span>•</span> Data & Technology</h2>
+
+          <p class="hero-description">
+            I combine quantitative thinking, financial advisory, data analysis,
+            and technology to understand problems and develop practical solutions.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <i class="fas fa-folder-open"></i> Explore My Work
+            </a>
+            <!-- The CV is currently stored in the repository's images folder. -->
+            <a class="btn btn-outline" href="images/SilasOnyango_CV.pdf"
+              target="_blank" rel="noopener">
+              <i class="fas fa-file-pdf"></i> View CV
+            </a>
+          </div>
+
+          <div class="hero-links">
+            <a href="https://github.com/OnyangoSilas"
+              target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="mailto:silasonyango019@gmail.com">
+              <i class="fas fa-envelope"></i> Email
+            </a>
+            <a href="https://wa.me/254700117960"
+              target="_blank" rel="noopener">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-frame">
+            <img src="images/Actuary%20Image.jpeg"
+              alt="Portrait of Onyango Silas"
+              class="profile-image">
+          </div>
+
+          <div class="floating-label">
+            <i class="fas fa-chart-line"></i>
+            <img src="images/powerbi-dashboard.jpg"
+              alt="Preview of a Power BI dashboard"
+              loading="lazy">
+            Learning. Analysing. Building.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I am an undergraduate student pursuing a Bachelor of Science
+              in Actuarial Science with IT at Tom Mboya University. My academic
+              interests include mathematics, probability, statistics,
+              insurance, financial risk, and information technology.
+            </p>
+
+            <p>
+              I currently work as a Financial Advisor with CIC Insurance,
+              where I engage with clients and help them understand relevant
+              insurance and financial-protection solutions.
+            </p>
+
+            <p>
+              My practical experience also includes data management, analysis,
+              reporting, and digital systems. During my industrial attachment
+              at LVCT Health, I worked with data workflows and tools including
+              Excel, R, Power BI, Looker Studio, and digital data-collection
+              platforms. This was practical programme-data experience, not a
+              claim of being a public-health specialist.
+            </p>
+
+            <p>
+              I enjoy turning raw information into structured datasets,
+              useful visualisations, reports, and working digital solutions.
+              I am particularly interested in the intersection of actuarial
+              science, insurance, finance, data analytics, and technology.
+            </p>
+          </div>
+
+          <aside class="info-card">
+            <h3>Professional Snapshot</h3>
+            <div class="info-row">
+              <i class="fas fa-graduation-cap"></i>
+              <div><strong>Academic programme</strong><span>BSc. Actuarial Science with IT</span></div>
+            </div>
+            <div class="info-row">
+              <i class="fas fa-university"></i>
+              <div><strong>University</strong><span>Tom Mboya University</span></div>
+            </div>
+            <div class="info-row">
+              <i class="fas fa-briefcase"></i>
+              <div><strong>Current role</strong><span>Financial Advisor — CIC Insurance</span></div>
+            </div>
+            <div class="info-row">
+              <i class="fas fa-chart-bar"></i>
+              <div><strong>Core interests</strong><span>Actuarial science, insurance, finance and analytics</span></div>
+            </div>
+            <div class="info-row">
+              <i class="fas fa-laptop-code"></i>
+              <div><strong>Technology</strong><span>Data analysis, databases and web development</span></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <p class="eyebrow">MY PROFESSIONAL JOURNEY</p>
+        <h2 class="section-title">Experience</h2>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <p class="timeline-date">Current role</p>
+              <h3>Financial Advisor</h3>
+              <h4>CIC Insurance</h4>
+              <p>
+                Engage prospective and existing clients, identify their
+                financial-protection needs, explain relevant insurance
+                solutions, and support informed decisions.
+              </p>
+              <span class="tag">Insurance</span>
+              <span class="tag">Financial Services</span>
+              <span class="tag">Client Engagement</span>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <p class="timeline-date">11 May – 31 July 2026</p>
+              <h3>Industrial Attachment</h3>
+              <h4>LVCT Health</h4>
+              <p>
+                Gained practical experience in data management, data quality
+                reviews, monitoring and evaluation, analysis, and reporting.
+                Cleaned and transformed datasets using Excel and R, developed
+                Power BI and Looker Studio dashboards, and gained exposure to
+                digital data-collection tools and KenyaEMR workflows.
+              </p>
+              <span class="tag">Data Management</span>
+              <span class="tag">Data Analysis</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">M&amp;E</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section class="section" id="leadership">
+      <div class="container">
+        <p class="eyebrow">LEADERSHIP & SERVICE</p>
+        <h2 class="section-title">Leadership Experience</h2>
+
+        <div class="education-card">
+          <div class="card-icon"><i class="fas fa-users"></i></div>
+          <div>
+            <h3>Secretary — Society of Actuarial Science Students</h3>
+            <p class="education-status">Tom Mboya University (SOATMU)</p>
+            <p>
+              Support society administration, documentation, communication,
+              meeting coordination, and initiatives aimed at strengthening
+              student engagement and the professional development of
+              Actuarial Science students.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2 class="section-title">Skills & Competencies</h2>
+
+        <div class="card-grid">
+          <article class="feature-card">
+            <div class="card-icon"><i class="fas fa-calculator"></i></div>
+            <h3>Actuarial & Quantitative</h3>
+            <p>Mathematics, probability, statistics, quantitative reasoning,
+              and foundational actuarial concepts.</p>
+            <div class="tags">
+              <span class="tag">Mathematics</span>
+              <span class="tag">Statistics</span>
+              <span class="tag">Risk Concepts</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon"><i class="fas fa-handshake"></i></div>
+            <h3>Financial Services</h3>
+            <p>Insurance advisory, client communication, needs assessment,
+              and explaining financial-protection options.</p>
+            <div class="tags">
+              <span class="tag">Insurance</span>
+              <span class="tag">Advisory</span>
+              <span class="tag">Communication</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon"><i class="fas fa-chart-column"></i></div>
+            <h3>Data Analytics & BI</h3>
+            <p>Data cleaning, transformation, statistical analysis,
+              visualisation, dashboard development, and reporting.</p>
+            <div class="tags">
+              <span class="tag">Excel</span>
+              <span class="tag">R</span>
+              <span class="tag">Python</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Looker Studio</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon"><i class="fas fa-database"></i></div>
+            <h3>Data Systems & Collection</h3>
+            <p>Practical exposure to digital forms, data validation,
+              data quality, and database-supported workflows.</p>
+            <div class="tags">
+              <span class="tag">KoboToolbox</span>
+              <span class="tag">ODK</span>
+              <span class="tag">REDCap</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon"><i class="fas fa-code"></i></div>
+            <h3>IT & Web Development</h3>
+            <p>Building web pages and exploring database-driven
+              applications and digital solutions.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">PHP</span>
+              <span class="tag">XAMPP</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon"><i class="fas fa-file-lines"></i></div>
+            <h3>Reporting & Coordination</h3>
+            <p>Preparing reports, maintaining documentation,
+              coordinating activities, and communicating findings.</p>
+            <div class="tags">
+              <span class="tag">Reporting</span>
+              <span class="tag">Documentation</span>
+              <span class="tag">Teamwork</span>
+            </div>
+          </article>
+        </div>
+        <p class="note">
+          Skills listed reflect practical exposure and developing competencies.
+          Add proficiency levels only where you can confidently demonstrate them.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-intro">
+          Selected analytical and technology work. Project images below use
+          files already uploaded to this repository; replace them with updated
+          screenshots whenever you are ready.
+        </p>
+
+        <div class="card-grid project-grid">
+          <article class="project-card">
+            <img src="images/pmtct-system.jpg"
+              alt="Screenshot of the PMTCT data management system"
+              loading="lazy">
+            <div class="project-body">
+              <span class="project-type">Database Application</span>
+              <h3>PMTCT Data Management System</h3>
+              <p>
+                Developed a working local system with a data-entry and
+                validation workflow, MySQL database storage, and data
+                prepared for Power BI reporting.
+              </p>
+              <div class="tags">
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">XAMPP</span>
+                <span class="tag">Power BI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="images/powerbi-dashboard.jpg"
+              alt="Screenshot of a Power BI dashboard"
+              loading="lazy">
+            <div class="project-body">
+              <span class="project-type">Business Intelligence</span>
+              <h3>Power BI Dashboards & Reporting</h3>
+              <p>
+                Cleaned and transformed datasets, developed dashboard
+                visuals, and presented indicators and trends to support
+                monitoring and data-informed reporting.
+              </p>
+              <div class="tags">
+                <span class="tag">Power BI</span>
+                <span class="tag">Data Modelling</span>
+                <span class="tag">KPI Reporting</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-placeholder">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Statistical Computing</span>
+              <h3>R & Data Analysis</h3>
+              <p>
+                Practical work involving data cleaning, coding,
+                transformation, statistical analysis, visualisation,
+                and reporting using R.
+              </p>
+              <div class="tags">
+                <span class="tag">R</span>
+                <span class="tag">Statistics</span>
+                <span class="tag">Data Visualisation</span>
+              </div>
+              <span class="project-status">Add a representative R output screenshot</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-placeholder">
+              <i class="fas fa-mobile-screen-button"></i>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Digital Data Collection</span>
+              <h3>Digital Forms & Data Workflows</h3>
+              <p>
+                Built and practised digital data-collection forms and
+                workflows using KoboToolbox, ODK, REDCap, Google Sheets,
+                and HTML form tools.
+              </p>
+              <div class="tags">
+                <span class="tag">KoboToolbox</span>
+                <span class="tag">ODK</span>
+                <span class="tag">REDCap</span>
+                <span class="tag">HTML</span>
+              </div>
+              <span class="project-status">Add a form preview screenshot</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-placeholder">
+              <i class="fas fa-globe"></i>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Web & Business Project</span>
+              <h3>Real Ventures Web Project</h3>
+              <p>
+                A business-oriented web project exploring online presence,
+                service presentation, and future digital business-management
+                capabilities.
+              </p>
+              <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <span class="project-status">Add a project screenshot when available</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-placeholder">
+              <i class="fas fa-shield-halved"></i>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Actuarial Research Concept</span>
+              <h3>Student Personal-Electronics Protection Scheme</h3>
+              <p>
+                An actuarial project concept focused on pricing and the
+                financial sustainability of a proposed student electronics
+                protection scheme using simulation.
+              </p>
+              <div class="tags">
+                <span class="tag">Actuarial Pricing</span>
+                <span class="tag">Simulation</span>
+                <span class="tag">Financial Sustainability</span>
+              </div>
+              <span class="project-status">Research project — present as a proposal until completed</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="center-action">
+          <a class="btn btn-primary"
+            href="https://github.com/OnyangoSilas"
+            target="_blank" rel="noopener">
+            View GitHub Repository <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <p class="eyebrow">ACADEMIC BACKGROUND</p>
+        <h2 class="section-title">Education & Development</h2>
+
+        <div class="education-card">
+          <div class="card-icon"><i class="fas fa-user-graduate"></i></div>
+          <div>
+            <h3>Tom Mboya University</h3>
+            <p class="education-status">Bachelor of Science in Actuarial Science with IT</p>
+            <p>
+              Undergraduate studies covering actuarial mathematics,
+              probability, statistics, computing, and related quantitative
+              disciplines.
+            </p>
+          </div>
+        </div>
+
+        <div class="education-card">
+          <div class="card-icon"><i class="fas fa-book-open"></i></div>
+          <div>
+            <h3>Continuous Professional Development</h3>
+            <p>
+              Continuing to build practical capabilities in analytics,
+              programming, insurance, financial services, digital systems,
+              and research.
+            </p>
+            <p class="note">
+              Verified certificates can be added here when available.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact-layout">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2 class="section-title">Contact Me</h2>
+          <p>
+            For professional discussions, insurance enquiries, collaboration,
+            project enquiries, and opportunities, feel free to get in touch.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <a href="mailto:silasonyango019@gmail.com" class="contact-link">
+            <i class="fas fa-envelope"></i>
+            <span><strong>Email</strong><small>silasonyango019@gmail.com</small></span>
+          </a>
+          <a href="tel:+254700117960" class="contact-link">
+            <i class="fas fa-phone"></i>
+            <span><strong>Phone</strong><small>+254 700 117 960</small></span>
+          </a>
+          <a href="https://wa.me/254700117960"
+            target="_blank" rel="noopener" class="contact-link">
+            <i class="fab fa-whatsapp"></i>
+            <span><strong>WhatsApp</strong><small>Start a conversation</small></span>
+          </a>
+          <a href="https://github.com/OnyangoSilas"
+            target="_blank" rel="noopener" class="contact-link">
+            <i class="fab fa-github"></i>
+            <span><strong>GitHub</strong><small>Explore my code</small></span>
+          </a>
+          <div class="contact-link">
+            <i class="fas fa-location-dot"></i>
+            <span><strong>Location</strong><small>Homa Bay, Kenya</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="logo" href="#home">~S4R<span>™</span></a>
+      <p>Actuarial Science · Financial Services · Data · Technology</p>
+      <p>© <span id="currentYear">2026</span> Onyango Silas. All rights reserved.</p>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
