@@ -555,13 +555,6 @@ a:focus-visible {
   text-decoration: underline;
 }
 
-.project-status {
-  display: block;
-  color: var(--muted);
-  font-size: 0.8rem;
-  margin-top: 12px;
-}
-
 .center-action {
   text-align: center;
   margin-top: 35px;
@@ -772,8 +765,7 @@ a:focus-visible {
   .profile-image {
     aspect-ratio: 1 / 1;
   }
-
-  .hero-actions,
+.hero-actions,
   .hero-links {
     justify-content: center;
   }
