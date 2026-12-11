@@ -860,3 +860,20 @@ a:focus-visible {
   border: 1px solid var(--border);
   box-shadow: var(--shadow);
 }
+
+
+.hero-visual {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 340px);
+}
+
+.profile-frame {
+  transform: none;
+}
+
+/* Remove unnecessary floating elements */
+.floating-label,
+.dashboard-preview {
+  display: none !important;
+}
