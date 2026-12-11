@@ -837,3 +837,26 @@ a:focus-visible {
     animation-iteration-count: 1 !important;
   }
 }
+
+.hero-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.floating-label {
+  position: static;
+  max-width: 100%;
+  text-align: center;
+}
+
+.dashboard-preview {
+  width: 100%;
+  max-width: 340px;
+  height: 190px;
+  object-fit: contain;
+  border-radius: 15px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
